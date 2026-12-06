@@ -154,7 +154,7 @@ try:
 except TypeError:
     assert True
 else:
-    assert False, "не сгенерировалось исключение TypeError"
+    assert False, "не сгенерировалось исключение TypeError "
 
 cr.y = 7.8
 cr.radius = 10.6
